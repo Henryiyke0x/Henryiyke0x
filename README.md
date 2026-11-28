@@ -4,7 +4,7 @@
 Hi👋, I'm Henry Nnamdi Ikechukwu  (Henryiyke0x). Here's my only Portfolio for the main time.
 
 ## Tech-Stack:
-Backend: Python, Go, Node js (Express).
+Backend: Python, Go, Rust, Node js (Express).
 
 Frontend: HTML, CSS, JavaScript.
 
